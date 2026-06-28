@@ -1,8 +1,6 @@
 #!/bin/bash
- 
-clear
 
-echo -e "Nombre y Apellido: Pablo Andrés Fernández Barriga \nDescripción: Práctica en parámetros"
+echo -e "Nombre y Apellido: pablofernandez \nDescripción: Practica en parametros"
  
 echo "El nombre del script ejecutado es: $0"
  
